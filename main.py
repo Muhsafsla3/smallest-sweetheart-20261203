@@ -15,4 +15,5 @@ for p in glob.glob('/input/*.in'):
   if c and len(c)+1+len(x)>100:o+=[c];c=x
   else:c=c+' '+x if c else x
  if c:o+=[c]
- q='/output/'+p[7:-3]+'.out';os.makedirs('/output',exist_ok=True);open(q,'w').write(json.dumps({'reply':r,'remember':o})+'\n')
+ q='/output/'+p[7:-3]+'.out';os.makedirs('/output',exist_ok=True)
+ open(q,'w').write(json.dumps({'reply':r,'remember':o})+'\n')
